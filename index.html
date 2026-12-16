@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vaishnavi | Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Vaishnavi.</h1>
+
+        <nav>
+            <a href="#" onclick="showSection('home')">Home</a>
+            <a href="#" onclick="showSection('about')">About</a>
+            <a href="#" onclick="showSection('skills')">Skills</a>
+            <a href="#" onclick="showSection('projects')">Projects</a>
+            <a href="#" onclick="showSection('contact')">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Home Section -->
+        <section id="home" class="page-section active hero">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h2>Hi, I'm <span>Vaishnavi Shewale</span></h2>
+
+            <h3>Aspiring Web Developer</h3>
+
+            <p>
+                I am a TYBSc Computer Science student interested
+                in Web Development. I enjoy learning new technologies
+                and creating simple, beautiful and responsive websites.
+            </p>
+
+            <button onclick="showSection('projects')">
+                Explore My Work
+            </button>
+
+            <button class="secondary-btn" onclick="showSection('contact')">
+                Contact Me
+            </button>
+        </section>
+
+        <!-- About Section -->
+       
+<section id="about" class="page-section">
+    <h2>About Me</h2>
+
+    <p class="about-intro">
+        Hello! I'm <span>Vaishnavi Shewale</span>,
+        a TYBSc Computer Science student passionate
+        about learning Web Development.
+    </p>
+
+    <div class="about-container">
+
+        <div class="about-card">
+            <h3>Who I Am</h3>
+            <p>
+                I am a creative learner who enjoys exploring
+                new technologies and improving my skills.
+            </p>
+        </div>
+
+        <div class="about-card">
+            <h3>What I Do</h3>
+            <p>
+                I am learning HTML, CSS and JavaScript
+                to create attractive and responsive websites.
+            </p>
+        </div>
+
+        <div class="about-card">
+            <h3>My Goal</h3>
+            <p>
+                My goal is to become a skilled web developer
+                and build useful real-world projects.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+        <!-- Skills Section -->
+        
+<section id="skills" class="page-section">
+    <h2>My Skills</h2>
+
+    <p class="skills-intro">
+        Technologies I am learning and using
+        to build my web development skills.
+    </p>
+
+    <div class="skill-container">
+
+        <div class="skill-card">
+            <div class="skill-icon">🌐</div>
+            <h3>HTML5</h3>
+            <p>
+                Building the structure and content
+                of modern websites.
+            </p>
+            <span class="skill-status">Learning & Practicing</span>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">🎨</div>
+            <h3>CSS3</h3>
+            <p>
+                Designing attractive layouts,
+                colors and responsive websites.
+            </p>
+            <span class="skill-status">Learning & Practicing</span>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">⚡</div>
+            <h3>JavaScript</h3>
+            <p>
+                Learning programming basics
+                and interactive website features.
+            </p>
+            <span class="skill-status">Currently Learning</span>
+        </div>
+
+    </div>
+</section>
+
+        <!-- Projects Section -->
+        
+<section id="projects" class="page-section">
+    <h2>My Projects</h2>
+
+    <p class="projects-intro">
+        Here are the projects I am currently working on
+        and building as I learn.
+    </p>
+
+    <div class="project-container">
+
+        <div class="project-card">
+            <div class="project-icon">💻</div>
+
+            <h3>Personal Portfolio Website</h3>
+
+            <p>
+                A personal portfolio website created to
+                showcase my introduction, skills and projects.
+            </p>
+
+            <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+
+            <span class="project-status">In Progress</span>
+        </div>
+
+        <div class="project-card coming-soon">
+            <div class="project-icon">🚀</div>
+
+            <h3>More Projects Coming Soon</h3>
+
+            <p>
+                I am learning new technologies and
+                looking forward to building more projects.
+            </p>
+
+            <span class="project-status">Coming Soon</span>
+        </div>
+
+    </div>
+</section>
+
+
+        <!-- Contact Section -->
+        
+<section id="contact" class="page-section">
+
+    <h2>Get In Touch</h2>
+
+    <p class="contact-intro">
+        Have a question or want to connect?
+        Feel free to send me a message!
+    </p>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+            <h3>Let's Connect!</h3>
+
+            <p>
+                I am always interested in learning new things,
+                connecting with people and exploring opportunities.
+            </p>
+
+            <div class="contact-detail">
+                <span>📧</span>
+                <div>
+                    <h4>Email</h4>
+                    <p>vaishnavishewale021@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <span>💻</span>
+                <div>
+                    <h4>Interest</h4>
+                    <p>Web Development</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-form">
+            <h3>Send Me a Message</h3>
+
+            <form id="contactForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Your Email"
+                    required
+                >
+
+                <textarea
+                    id="message"
+                    placeholder="Write your message..."
+                    rows="5"
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+                <p id="form-message"></p>
+
+            </form>
+        </div>
+
+    </div>
+
+</section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Vaishnavi Shewale. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
